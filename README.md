@@ -12,9 +12,9 @@
 ### 🚀 About Me
 
 - 🎓 Final-year **B.Tech in Computer Science (AI & Data Analytics)** at MIT ADT University, Pune
-- 🧠 I build **AI-powered, production-deployed full-stack products** — not just notebooks
+- 🧠 I build **AI-powered, production-deployed full-stack products** not just notebooks
 - 💼 Internship experience at **Microsoft (Azure)**, **CodSoft (AI/ML)**, and **LaunchED Global (AI Mentorship)**
-- 🔭 Currently building **CareerPilot AI** — a full-stack SaaS platform for AI-driven career management
+- 🔭 Currently building **CareerPilot AI** a full-stack SaaS platform for AI-driven career management
 - 🌱 Deepening my skills in **DSA, system design, and applied deep learning**
 - 🎯 Looking for **AI/ML Engineer** or **Software Engineer** roles where I can ship real products
 - ⚡ Fun fact: I'd rather deploy a rough MVP than polish a perfect prototype that never ships
@@ -67,7 +67,7 @@
 ### 📌 Featured Projects
 
 #### 🧭 [CareerPilot AI](https://github.com/Coderyashodhan/CareerPilot-AI)
-Full-stack AI-powered career management SaaS — ATS resume scoring, AI-generated career roadmaps, streak/task tracking, interview prep, application tracker, and a Gemini-powered AI mentor chatbot.
+Full-stack AI-powered career management SaaS ATS resume scoring, AI-generated career roadmaps, streak/task tracking, interview prep, application tracker, and a Gemini-powered AI mentor chatbot.
 **Stack:** React + Vite · Flask · SQLite · Google Gemini API · deployed on Netlify + Render
 
 #### 🎓 [Smartcampus AI](https://github.com/Coderyashodhan/Smartcampus-ai)
