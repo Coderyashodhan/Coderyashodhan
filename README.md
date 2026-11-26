@@ -1,93 +1,168 @@
-<h1 align="center">Hi, I'm Yashodhan Sakhare 👋</h1>
-<h3 align="center">AI/ML Engineer & Full-Stack Developer | Building intelligent products end-to-end</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:1f6feb,100:8957e5&height=260&section=header&text=Yashodhan%20Sakhare&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=AI%2FML%20Engineer%20%7C%20Pune%2C%20India&descSize=20&descAlignY=64&descColor=e6edf3&animation=twinkling" alt="Yashodhan Sakhare">
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yashodhan-sakhare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://builtbyyashodhan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=58A6FF&center=true&vCenter=true&width=760&height=44&lines=What+I%27ve+built%3A+7+AI+projects;CareerPilot+AI%3A+career+platform+with+an+AI+mentor;SmartCampus+AI%3A+WhatsApp+admission+bot+in+3+languages;AI+Job+Search+Agent%3A+live+jobs+from+4+sources;Student+Attendance+System%3A+face+recognition;Learning+and+Career+System%3A+AI+quizzes+and+roadmaps;Vehicle+Speed+Detection%3A+OpenCV+object+tracking;Patient+Bed+Booking%3A+hospital+resource+tracking" alt="Typing intro">
 </p>
-
----
-
-### 🚀 About Me
-
-- 🎓 Final-year **B.Tech in Computer Science (AI & Data Analytics)** at MIT ADT University, Pune
-- 🧠 I build **AI-powered, production-deployed full-stack products** not just notebooks
-- 💼 Internship experience at **Microsoft (Azure)**, **CodSoft (AI/ML)**, and **LaunchED Global (AI Mentorship)**
-- 🔭 Currently building **CareerPilot AI** a full-stack SaaS platform for AI-driven career management
-- 🌱 Deepening my skills in **DSA, system design, and applied deep learning**
-- 🎯 Looking for **AI/ML Engineer** or **Software Engineer** roles where I can ship real products
-- ⚡ Fun fact: I'd rather deploy a rough MVP than polish a perfect prototype that never ships
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Core**
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-</p>
-
-**AI / ML**
-<p>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
-<img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
-</p>
-
-**Full-Stack & Cloud**
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
-<img src="https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white">
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white">
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white">
-</p>
-
-**Tools & Analytics**
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-</p>
-
----
-
-### 📌 Featured Projects
-
-#### 🧭 [CareerPilot AI](https://github.com/Coderyashodhan/CareerPilot-AI)
-Full-stack AI-powered career management SaaS ATS resume scoring, AI-generated career roadmaps, streak/task tracking, interview prep, application tracker, and a Gemini-powered AI mentor chatbot.
-**Stack:** React + Vite · Flask · SQLite · Google Gemini API · deployed on Netlify + Render
-
-#### 🎓 [Smartcampus AI](https://github.com/Coderyashodhan/Smartcampus-ai)
-AI-powered WhatsApp admission assistant for Indian colleges, answering student queries in Hindi, Marathi, and English using LLaMA 3.3 and Twilio.
-**Stack:** Python · LLaMA 3.3 · Twilio API
-
-#### 🏥 AI-Powered Patient Bed Booking & Hospital Resource Management
-Hospital resource management ecosystem that automates bed booking and resource allocation using AI.
-**Stack:** Python
-
-#### 🎥 AI Facial Recognition Attendance System
-Automated student attendance system using real-time facial recognition.
-**Stack:** Python · OpenCV
-
-> 💡 See pinned repositories below for the live, most current versions of these projects.
-
-
-### 📫 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yashodhan-sakhare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://builtbyyashodhan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://builtbyyashodhan.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-8957e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/yashodhan-sakhare/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sakhareyash64@gmail.com"><img src="https://img.shields.io/badge/Email-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-Fresher-2ea44f?style=for-the-badge" alt="Open to work">
+</p>
+
+I've built 7 AI projects, including a career platform with an AI mentor, a WhatsApp admission bot in three languages, and a job search agent that pulls live listings.
+
+I'm a final year student at MIT ADT University, Pune, studying Computer Science with AI and Data Analytics. Most of what I build is LLM apps: a model behind a Flask API, with a React site or a WhatsApp chat in front of it.
+
+I'm looking for a fresher role in AI/ML engineering, software engineering or data analytics. Pune, Bangalore or remote.
+
+<br>
+
+## Projects
+
+### CareerPilot AI
+A career platform for students: ATS resume scoring, AI generated roadmaps, an application tracker and an AI mentor chatbot. It is live, with the React frontend on Netlify and the Flask API on Render.
+
+Stack: React, Vite, Flask, SQLite, Gemini API
+
+[Live demo](https://careerpilotai-builtbyyashodhan.netlify.app/) &nbsp;|&nbsp; [Code](https://github.com/Coderyashodhan?tab=repositories)
+
+<details>
+<summary>How it is wired</summary>
+
+```mermaid
+flowchart LR
+    A[Browser] ==> B[React on Netlify]
+    B ==> C[Flask API on Render]
+    C ==> D[(SQLite)]
+    C ==> E[Gemini API]
+```
+
+</details>
+
+### SmartCampus AI
+A WhatsApp assistant that answers admission questions in Hindi, Marathi and English. Built for a pharmacy college, and documented in an IEEE format research paper.
+
+Stack: Groq (LLaMA 3.3 70B), Flask, Twilio API
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+<details>
+<summary>How it is wired</summary>
+
+```mermaid
+flowchart LR
+    A[Student on WhatsApp] ==> B[Twilio]
+    B ==> C[Flask agent]
+    C ==> D[Groq LLaMA 3.3 70B]
+    D ==> C
+    C ==> B
+```
+
+</details>
+
+### AI Job Search Agent
+Collects live listings from Adzuna, Greenhouse, Lever and Ashby, filters them by the roles I want, and refreshes on a schedule. I use it for my own job search.
+
+Stack: Python, Celery, Docker
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+<details>
+<summary>How it is wired</summary>
+
+```mermaid
+flowchart LR
+    A[Adzuna, Greenhouse, Lever, Ashby] ==> B[Source adapters]
+    B ==> C[Celery beat schedule]
+    C ==> D[Filtered job list]
+    E[Manual add form] ==> D
+```
+
+</details>
+
+### Student Attendance System
+Marks classroom attendance from a camera feed using face recognition. My final year group project, with a research paper.
+
+Stack: Python, OpenCV, Flask
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+### AI Personalized Learning, Assessment and Career System
+A Flask platform that gives each student a personalized learning path, AI generated quizzes and skill based resource recommendations, using NLP and OpenRouter APIs.
+
+Stack: Python, Flask, NLP, OpenRouter API
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+### Vehicle Speed Detection
+Real time vehicle speed estimation with OpenCV and object tracking, tested across different traffic conditions to get accurate readings.
+
+Stack: Python, OpenCV, Object Tracking, Video Analytics
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+### AI Powered Patient Bed Booking and Hospital Resource Management
+A healthcare system for booking patient beds and tracking hospital resources in real time.
+
+Stack: Python, Flask
+
+[Code](https://github.com/Coderyashodhan?tab=repositories)
+
+<br>
+
+## Things that broke, and what fixed them
+
+Deploying is where most student projects stop. These are real problems I hit and solved.
+
+| What went wrong | Fix |
+|:---|:---|
+| The built frontend still called localhost in production | Pointed it at the deployed API |
+| The browser blocked calls from Netlify to Render (CORS) | Allowed the frontend origin on the Flask API |
+| Refreshing a page on Netlify returned 404 | Added a redirect rule so every route loads the app |
+| Render had no deploy config | Wrote a render.yaml |
+| The Gemini key would have been visible in the browser | Moved the AI mentor to a server side endpoint |
+| The job agent Docker build failed | Pinned the base image to Python 3.12 slim bookworm |
+| The scheduled task only searched one role | Looped over every preferred role |
+| Scraping job sites risks breaking their terms | Built the Adzuna adapter as a licensed aggregator |
+
+<br>
+
+## Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,java,react,flask,pytorch,tensorflow,opencv,mysql,mongodb,docker,azure,git&perline=13" alt="Skills">
+</p>
+
+Also: scikit learn, Pandas, NumPy, Celery, Vite, SQLite, Power BI, Tableau, Twilio API, Gemini, Groq, OpenRouter
+
+<br>
+
+## Experience
+
+| Company | Role | Work |
+|:---|:---|:---|
+| CodSoft | AI/ML Intern | Movie recommendation system and a Tic Tac Toe playing agent in Python |
+| LaunchED Global | AI Mentorship Program | Hands on machine learning and AI projects |
+| Microsoft | Azure Intern | Core Azure services and cloud deployment |
+
+## Education
+
+B.Tech in Computer Science (AI and Data Analytics), MIT ADT University, Pune. CGPA 8.17
+
+Diploma in Computer Engineering, MIT World Peace University, Pune
+
+Certificates from IBM, Google, TATA Group, LearnQuest and EDUCBA
+
+<br>
+
+## What drives me
+
+I'm passionate about using AI to make everyday life simpler, and I build projects that solve real problems for real people.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:8957e5,55:1f6feb,100:0d1117&height=120&section=footer" alt="">
 </p>
